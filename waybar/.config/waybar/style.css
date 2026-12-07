@@ -1,9 +1,10 @@
-@import "colorschemes/everforest.css";
+/*@import "colorschemes/everforest.css";*/
+@import "colorschemes/gruvbox.css";
 
 /* ─── Global ───────────────────────────────────────────── */
 * {
     border: none;
-    font-family: "JetBrainsMono Nerd Font", "Font Awesome 6 Free";
+    font-family: "Hack", "JetBrainsMono Nerd Font", "Font Awesome 6 Free";
     font-size: 13px;
     min-height: 0;
 }

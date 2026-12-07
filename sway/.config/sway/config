@@ -19,7 +19,7 @@ set $calc io.github.Qalculate.qalculate-qt
 ### Output configuration
 #
 # Default wallpaper (more resolutions are available in /usr/share/backgrounds/sway/)
- output * bg $HOME/.config/backgrounds/Everforest/fuji.jpg fill
+ output * bg $HOME/.config/backgrounds/Gruvbox/waterfall.png fill
 #
 # Example configuration:
 #
@@ -41,8 +41,8 @@ set $calc io.github.Qalculate.qalculate-qt
 
   
 #set gtk apps to dark mode
-exec = gsettings set org.gnome.desktop.interface color-scheme "prefer-dark"
-exec = gsettings set org.gnome.desktop.interface gtk-theme "adw-gtk3" 
+exec_always gsettings set org.gnome.desktop.interface color-scheme 'prefer-dark'   
+# exec = gsettings set org.gnome.desktop.interface gtk-theme "adw-gtk3" 
 # enforce qt to scale to 1
 exec = QT_SCALE_FACTOR=1
 

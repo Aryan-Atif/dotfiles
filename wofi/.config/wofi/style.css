@@ -15,6 +15,14 @@
 @define-color	everforest-selected #272e33;
 @define-color	everforest-selected-text #a7c080;
 
+/* Grubbox */
+@define-color gruvbox-background #282828;
+@define-color gruvbox-altbackground #32302f;
+@define-color gruvbox-foreground #3c3836;
+@define-color gruvbox-active #b8bb26;
+@define-color gruvbox-selected #32302f;
+@define-color gruvbox-selected-text #b8bb26;
+
 * {
   font-family: 'CaskaydiaCove Nerd Font', monospace;
   font-size: 14px;
@@ -24,9 +32,9 @@
 window {
   margin: 0px;
   padding: 7px;
-  border: 2px solid @everforest-foreground;
+  border: 2px solid @gruvbox-foreground;
   border-radius: 8px;
-  background-color: @everforest-background;
+  background-color: @gruvbox-background;
 }
 
 /* Inner Box */
@@ -34,7 +42,7 @@ window {
   margin: 5px;
   padding: 3px;
   border: none;
-  background-color: @everforest-foreground;
+  background-color: @gruvbox-foreground;
 }
 
 /* Outer Box */
@@ -42,7 +50,7 @@ window {
   margin: 5px;
   padding: 7px;
   border: none;
-  background-color: @everforest-background;
+  background-color: @gruvbox-background;
 }
 
 /* Scroll */
@@ -50,7 +58,7 @@ window {
   margin: 0px;
   padding: 10px;
   border: none;
-  background-color: @everforest-background;
+  background-color: @gruvbox-background;
 }
 
 /* Input */
@@ -59,44 +67,44 @@ window {
   padding: 10px;
   border: none;
   border-radius: 0.1em;
-  color: @everforest-selected-text;
-  background-color: @everforest-foreground;
+  color: @gruvbox-selected-text;
+  background-color: @gruvbox-foreground;
 }
 
 #input image {
     border: none;
-    color: @everforest-active;
+    color: @gruvbox-active;
 }
 
 #input * {
-  outline: 4px solid @everforest-active!important;
+  outline: 4px solid @gruvbox-active!important;
 }
 
 /* Text */
 #text {
   margin: 5px;
   border: none;
-  color: @everforest-foreground;
+  color: @gruvbox-foreground;
 }
 
 #entry {
-  background-color: @everforest-background;
+  background-color: @gruvbox-background;
 }
 
 #entry arrow {
   border: none;
-  color: @everforest-active;
+  color: @gruvbox-active;
 }
 
 /* Selected Entry */
 #entry:selected {
-  border: 0.11em solid @everforest-active;
+  border: 0.11em solid @gruvbox-active;
 }
 
 #entry:selected #text {
-  color: @everforest-selected-text;
+  color: @gruvbox-selected-text;
 }
 
 #entry:drop(active) {
-  background-color: @everforest-background!important;
+  background-color: @gruvbox-background!important;
 }
