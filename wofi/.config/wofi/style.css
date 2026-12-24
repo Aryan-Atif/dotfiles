@@ -48,7 +48,8 @@ window {
 /* Outer Box */
 #outer-box {
   margin: 5px;
-  padding: 7px;
+/*  padding: 7px;*/
+  padding: 30px;
   border: none;
   background-color: @gruvbox-background;
 }
@@ -83,6 +84,7 @@ window {
 /* Text */
 #text {
   margin: 5px;
+  padding: 3px;
   border: none;
   color: @gruvbox-foreground;
 }
